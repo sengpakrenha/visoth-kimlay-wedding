@@ -1,0 +1,51 @@
+{
+  "hero": {
+    "title": "Wedding Invitation",
+    "greeting": "Dear {name}, you are warmly invited",
+    "at": "at",
+    "valuableGuest": "Valuable Guest",
+    "open": "Open Invitation"
+  },
+  "countdown": {
+    "waiting": "Waiting for the special day",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds"
+  },
+  "couple": {
+    "connector": "♡"
+  },
+  "sections": {
+    "couple": "The Couple",
+    "welcoming": "We are honored to invite",
+    "ceremonies": "Ceremonies",
+    "venue": "Venue",
+    "gallery": "Gallery",
+    "gratitude": "With Gratitude"
+  },
+  "ceremonies": {
+    "day1": "Day 1",
+    "day2": "Day 2"
+  },
+  "parents": {
+    "groom": "Son of",
+    "bride": "Daughter of"
+  },
+  "venue": {
+    "ceremonies": "Ceremonies Event Location",
+    "parties": "Party Event Location",
+    "directions": "Get Directions"
+  },
+  "language": {
+    "switch": "ខ្មែរ"
+  },
+  "footer": {
+    "madeWith": "Made with love"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "notFound": "Page not found",
+    "goHome": "Go Home"
+  }
+}
